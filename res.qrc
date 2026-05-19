@@ -1,0 +1,29 @@
+<RCC>
+    <qresource prefix="/tokens">
+        <file>1.png</file>
+        <file>5.png</file>
+        <file>10.png</file>
+        <file>25.png</file>
+        <file>100.png</file>
+        <file>500.png</file>
+    </qresource>
+    <qresource prefix="/sounds">
+        <file>ChipSound.mp3</file>
+        <file>ChipSound2.mp3</file>
+        <file>bgmusic.mp3</file>
+        <file>DealingCard.mp3</file>
+        <file>DealingCard2.mp3</file>
+    </qresource>
+    <qresource prefix="/icons">
+        <file>mute.png</file>
+        <file>volume.png</file>
+        <file>mute2.png</file>
+        <file>volume2.png</file>
+        <file>quit.png</file>
+        <file>icon.ico</file>
+        <file>info.png</file>
+        <file>quit2.png</file>
+        <file>quit3.png</file>
+        <file>quit3.svg</file>
+    </qresource>
+</RCC>
